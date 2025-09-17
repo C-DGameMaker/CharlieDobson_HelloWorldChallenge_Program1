@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\W0525255\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\",
+  "WorkspaceRootPath": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AFB758F4-149B-4AF0-B00A-667F9ECD0E48}|CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1.csproj|c:\\users\\w0525255\\charlie\u0027s coding assigments\\charliedobson_helloworldchallenge_program1\\charliedobson_helloworldchallenge_program1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AFB758F4-149B-4AF0-B00A-667F9ECD0E48}|CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1.csproj|c:\\charlie\u0027s coding assigments\\charliedobson_helloworldchallenge_program1\\charliedobson_helloworldchallenge_program1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AFB758F4-149B-4AF0-B00A-667F9ECD0E48}|CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1.csproj|solutionrelative:charliedobson_helloworldchallenge_program1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,10 +20,10 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\W0525255\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1\\Program.cs",
+              "DocumentMoniker": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1\\Program.cs",
               "RelativeDocumentMoniker": "CharlieDobson_HelloWorldChallenge_Program1\\Program.cs",
-              "ToolTip": "C:\\Users\\W0525255\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1\\Program.cs*",
-              "RelativeToolTip": "CharlieDobson_HelloWorldChallenge_Program1\\Program.cs*",
+              "ToolTip": "C:\\Charlie\u0027s Coding Assigments\\CharlieDobson_HelloWorldChallenge_Program1\\CharlieDobson_HelloWorldChallenge_Program1\\Program.cs",
+              "RelativeToolTip": "CharlieDobson_HelloWorldChallenge_Program1\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T13:23:59.349Z",
