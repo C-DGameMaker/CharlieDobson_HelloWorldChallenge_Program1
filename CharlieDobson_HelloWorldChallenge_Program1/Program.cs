@@ -10,22 +10,13 @@ namespace CharlieDobson_HelloWorldChallenge_Program1
     {
         static void Main(string[] args)
         {
-            Console.ForegroundColor = ConsoleColor.Blue;
-            Console.WriteLine("Hello World!");
-            Console.ReadKey();
-            Console.Clear();
+            int healthA = 100;
+            int healthB = 100;
+            int def = 15;
 
-            string myName = "Charlie";
-            Console.WriteLine("My name is:");
-            Console.ReadKey();
-            Console.WriteLine(myName);
-            Console.ReadKey();
-            int myAge = 18;
-            Console.WriteLine("And I am:");
-            Console.WriteLine(myAge);
-            Console.ReadKey();
-            Console.WriteLine("Years old!");
-            Console.ReadKey();
+            healthA = healthB - (1250 / def);
+
+            Console.WriteLine(healthA);
         }
     }
 }
